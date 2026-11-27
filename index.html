@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rajkumar College, Raipur | Redesign Concept</title>
+<meta name="description" content="Student redesign concept of the Rajkumar College, Raipur website: responsive, accessible and easy to navigate.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top">
+  <div class="bar">
+    <a class="brand" href="#home"><span class="crest">RKC</span><span>Rajkumar College<small>Raipur &middot; Est. 1882</small></span></a>
+    <button id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#home">Home</a><a href="#about">About Us</a><a href="#academics">Academics</a><a href="#facilities">Facilities</a><a href="#gallery">Gallery</a><a href="#admissions">Admissions</a><a class="cta" href="#contact">Contact Us</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section id="home" class="hero" aria-roledescription="carousel" aria-label="Highlights">
+  <div class="slides">
+    <article class="slide on s1"><div><h1>A Heritage of Learning Since 1882</h1><p>One of India's oldest public schools, on a 125-acre campus in the heart of Raipur.</p><a class="btn" href="#about">Our Story</a></div></article>
+    <article class="slide s2"><div><h2>Day and Boarding, Boys and Girls</h2><p>A caring second home with strong academics, sport and the arts.</p><a class="btn" href="#facilities">Explore Facilities</a></div></article>
+    <article class="slide s3"><div><h2>Admissions Open</h2><p>Send an enquiry online and the school office will get in touch.</p><a class="btn" href="#admissions">Enquire Now</a></div></article>
+  </div>
+  <button class="arrow prev" aria-label="Previous slide">&#10094;</button><button class="arrow next" aria-label="Next slide">&#10095;</button>
+  <div class="dots" role="tablist" aria-label="Choose slide"></div>
+</section>
+
+<section id="about" class="wrap">
+  <h2>About Us</h2>
+  <div class="two">
+    <p>Rajkumar College was founded in 1882 at Jabalpur by Sir Andrew Fraser and moved to its present site in Raipur in 1894. It is one of the five Chiefs' Colleges of India and the only one in Chhattisgarh. Today it is a co-educational day and boarding school affiliated to the Council for the Indian School Certificate Examinations (CISCE).</p>
+    <p>Our website concept puts the most important information first: who we are, what we teach, where to find us and how to apply, with a clear path to each from every page on a phone, tablet or computer.</p>
+  </div>
+  <ul class="stats">
+    <li><b data-n="1882" data-plain="1">0</b><span>Year founded</span></li>
+    <li><b data-n="125">0</b><span>Acre campus</span></li>
+    <li><b data-n="1894" data-plain="1">0</b><span>At Raipur since</span></li>
+    <li><b data-n="2">0</b><span>Day and boarding</span></li>
+  </ul>
+</section>
+
+<section id="academics" class="alt"><div class="wrap">
+  <h2>Academics</h2>
+  <div class="tabs" role="tablist" aria-label="Stages"><button role="tab" aria-selected="true" data-t="t1">Junior School</button><button role="tab" aria-selected="false" data-t="t2">Middle School</button><button role="tab" aria-selected="false" data-t="t3">ISC (Classes 11-12)</button></div>
+  <div class="panel on" id="t1"><h3>Junior School</h3><p>A friendly start for young learners, built on language, numeracy, curiosity and play. The college serves children from about age 3.</p></div>
+  <div class="panel" id="t2"><h3>Middle School</h3><p>Building strong foundations in English, Hindi, mathematics, science and the humanities, alongside sport, music and clubs.</p></div>
+  <div class="panel" id="t3"><h3>ISC Streams</h3><p>Senior students choose from Science (PCM or PCB), Commerce and Arts, preparing for the ISC (Class XII) examination.</p></div>
+  <p class="note">Class-wise details and the academic calendar should be confirmed with the school office.</p>
+</div></section>
+
+<section id="facilities" class="wrap">
+  <h2>Facilities</h2>
+  <div class="cards">
+    <article><i>&#127968;</i><h3>Boarding Houses</h3><p>Separate houses for boys and girls with a mess and supervision, a second home for resident students.</p></article>
+    <article><i>&#128218;</i><h3>Library</h3><p>A reading space with books for different age groups.</p></article>
+    <article><i>&#127945;</i><h3>Sports</h3><p>Archery, horse riding, rifle shooting and a swimming pool, on a very large campus.</p></article>
+    <article><i>&#127963;</i><h3>Koriya Museum</h3><p>A heritage museum on campus, named after the princely state of Koriya.</p></article>
+  </div>
+</section>
+
+<section id="gallery" class="alt"><div class="wrap">
+  <h2>Gallery</h2>
+  <p class="note">Sample tiles. Replace each one with a real school photograph (see README).</p>
+  <div class="grid">
+    <button class="tile g1" data-c="Campus life"><span>&#127795;</span>Campus</button>
+    <button class="tile g2" data-c="Sports day"><span>&#127942;</span>Sports</button>
+    <button class="tile g3" data-c="Boarding house"><span>&#127969;</span>Boarding</button>
+    <button class="tile g4" data-c="Music and arts"><span>&#127917;</span>Arts</button>
+    <button class="tile g5" data-c="In the classroom"><span>&#129514;</span>Classroom</button>
+    <button class="tile g6" data-c="Annual events"><span>&#127881;</span>Events</button>
+  </div>
+</div></section>
+
+<section id="admissions" class="wrap">
+  <h2>Admissions</h2>
+  <div class="two">
+    <ol class="steps"><li><b>Enquire</b> using the form.</li><li><b>Visit</b> the campus and meet the school office.</li><li><b>Apply</b> with the required documents.</li><li><b>Admission</b> decision and joining.</li></ol>
+    <form id="enq" novalidate>
+      <h3>Admission Enquiry</h3>
+      <label>Parent's name<input name="parent" required autocomplete="name"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Phone<input type="tel" name="phone" required pattern="[0-9+ \-]{10,15}" autocomplete="tel"></label>
+      <label>Class applying for<select name="cls" required><option value="">Select</option><option>Junior School</option><option>Middle School</option><option>Class 11 (ISC)</option></select></label>
+      <label>Day or boarding<select name="mode" required><option value="">Select</option><option>Day</option><option>Boarding</option></select></label>
+      <label>Message (optional)<textarea name="msg" rows="3"></textarea></label>
+      <button class="btn" type="submit">Send Enquiry</button>
+      <p id="out" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section id="contact" class="alt"><div class="wrap">
+  <h2>Contact Us</h2>
+  <div class="cards c3">
+    <article><i>&#128205;</i><h3>Address</h3><p>G.E. Road, Raipur,<br>Chhattisgarh 492013</p><a href="https://www.google.com/maps/search/?api=1&query=Rajkumar+College+Raipur" target="_blank" rel="noopener">Open in Maps</a></article>
+    <article><i>&#128222;</i><h3>Phone</h3><p><a href="tel:+917714701051">0771-4701051</a><br><a href="tel:+917879702832">+91-7879702832</a></p></article>
+    <article><i>&#9993;</i><h3>Email</h3><p><a href="mailto:principal@rkcraipur.edu.in">principal@rkcraipur.edu.in</a></p></article>
+  </div>
+</div></section>
+</main>
+<footer><p>&copy; 2026 Student redesign concept for InAmigos Foundation, Task 4. Not the official website of Rajkumar College; details must be checked with the school.</p><a href="#top">Back to top &uarr;</a></footer>
+<div id="lb" class="lb" hidden><button aria-label="Close">&times;</button><div class="big"><span></span><p></p></div></div>
+<script src="js/script.js"></script>
+</body>
+</html>
